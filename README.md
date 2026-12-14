@@ -39,7 +39,10 @@ Below, you'll find my contact links, thanks for visiting, and feel free to reach
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" />&nbsp;&nbsp;
   <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="40" />
-
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=aws" />
+  </a>
+  
 </p>
 
 <h3 align="center">Tools</h3>
@@ -54,11 +57,18 @@ Below, you'll find my contact links, thanks for visiting, and feel free to reach
   </a>
 </p>
 
+<h3 align="center">Databases</h3>
+<p align="center">  
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=mysql" />
+  </a>
+
+</p>
 
 <h3 align="center">OS & Consoles</h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=windows,ubuntu" />
+    <img src="https://skillicons.dev/icons?i=windows,ubuntu,linux" />
   </a>
   <a href="https://go-skill-icons.vercel.app/">
     <img src="https://go-skill-icons.vercel.app/api/icons?i=gitbash" />
@@ -72,7 +82,10 @@ Below, you'll find my contact links, thanks for visiting, and feel free to reach
 </p>
 
 ## 🧩 Certifications & Courses. [Cert/Course Title - Organization - Issued on]
-*   **Python Essentials 1, Equal to PCEP[30-02] - Cisco Networking Academy - Aug, 2026**.
+*   **SQL and Relational Databases 101 - IBM - Dec 2026**.
+*   **AWS Practicioner Essentials - Nov 2026**.
+*   **Anthropic: Claude 101, Claude Code 101, Claude Code in Action, Ai Fluency Framework & Foundations**
+*   **Python Essentials 1, Equal to PCEP [30-02] - Cisco Networking Academy - Aug 2026**.
 *   **Introduction to Application Development on Kubernetes: Sandbox Course, Cloud Native Sandbox series - EPAM Systems - 2026**.
 *   **Artificial Intelligence - Samsung Innovation Campus - 2025**.
 
